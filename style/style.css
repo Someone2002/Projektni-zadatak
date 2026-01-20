@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #333333;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVIGACIJA */
+.navbar {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #f8f3ed;
+  border-bottom: 1px solid #e0dcd6;
+}
+
+.logo {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: row;
+}
+
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN */
+main {
+  padding: 30px;
+}
+
+/* INTRO */
+.intro {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* GRID RECEPATA */
+.recipe-grid {
+  display: flex;
+  flex-wrap: wrap;           
+  justify-content: center;  
+  gap: 30px;
+}
+
+/* KARTICE */
+.recipe-card {
+  display: flex;           
+  flex-direction: column;  
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
+  background-color: #f8f3ed;
+  border: 1px solid #e0dcd6;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+}
+
+.recipe-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #333333;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid #e0dcd6;
+  margin-top: 40px;
+}
+
+footer .naziv {
+
+    margin-bottom: 35px;
+}
+
+/* RECIPE PAGES */
+.recipe-page {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.recipe-section {
+  margin-bottom: 30px;
+}
+
+.recipe-section h3 {
+  border-bottom: 1px solid #e0dcd6;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.recipe-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 30px;
+  width: 500px;
+  border: 1px solid #e0dcd6;
+}
+
+button a {
+
+    text-decoration: none;
+}
+
+h2 {
+    animation: changeColor 2s infinite alternate;
+}
+
+@keyframes changeColor {
+    from { color: black; }
+    to { color: red; }
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+  .recipe-grid {
+    display: flex;
+    flex-direction: column;
+  }
+  }
